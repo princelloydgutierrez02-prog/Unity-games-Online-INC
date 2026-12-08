@@ -38,7 +38,7 @@ class UnityGamesApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFFF5F7F4),
         appBarTheme: const AppBarTheme(
           backgroundColor: deepEmerald,
-          foregroundColor: Colors.white,
+          foregroundColor: Colors.green,
           centerTitle: false,
         ),
         inputDecorationTheme: InputDecorationTheme(
