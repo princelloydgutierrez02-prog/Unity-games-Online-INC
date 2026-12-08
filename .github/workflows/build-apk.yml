@@ -27,8 +27,20 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Install dependencies
+      - 
+      - name: Generate Android platform files
+        run: flutter create --platforms=android .
+
+      - 
+      - name: Generate Android platform files
+        run: flutter create --platforms=android .
+
+      - name: Generate Android platform
+        run: flutter create --platforms=android .
+
+        name: Install dependencies
         run: flutter pub get
+
 
       - name: Build Android APK
         run: flutter build apk --release
